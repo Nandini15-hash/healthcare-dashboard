@@ -1,0 +1,16 @@
+.chart-container {
+    background: var(--card-background);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid var(--border-color);
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+#bloodPressureChart {
+    width: 100%;
+    height: 400px;
+    flex-grow: 1;
+}
